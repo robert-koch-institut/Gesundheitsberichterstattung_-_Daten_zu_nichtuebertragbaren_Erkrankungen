@@ -503,7 +503,7 @@
     {
       "name": "Standardisierung_ID",
       "type": "integer",
-      "description": "Art der Standardisierung für die Berechnung des Wertes:\n`0` = beobachtet\n`3` = altersstandardisiert",
+      "description": "Art der Standardisierung für die Berechnung des Wertes:\n`0` = beobachtet\n`3` = altersstandardisiert\n`4` = modelliert",
       "missingValues": [
         ""
       ],
@@ -511,7 +511,8 @@
         "required": true,
         "enum": [
           "0",
-          "3"
+          "3",
+          "4"
         ]
       }
     },
@@ -526,7 +527,8 @@
         "required": true,
         "enum": [
           "beobachtet",
-          "altersstandardisiert"
+          "altersstandardisiert",
+          "modelliert"
         ]
       }
     },
